@@ -1,0 +1,9 @@
+# Core dependencies
+Flask>=3.0,<4
+requests>=2.31,<3
+
+# Optional, for a production WSGI server instead of Flask's dev server:
+#   waitress>=3.0
+#
+# Optional, for Duo SAML login — install separately (needs native xmlsec libs):
+#   see requirements-saml.txt

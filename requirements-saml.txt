@@ -1,0 +1,5 @@
+# Optional: only needed if you enable Duo SSO (SAML) login.
+# python3-saml depends on the native xmlsec/libxml2 libraries. Install those
+# first (see the README's "Enable Duo SSO" section), then:
+#   pip install -r requirements-saml.txt
+python3-saml>=1.16

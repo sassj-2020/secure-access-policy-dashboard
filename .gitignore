@@ -1,0 +1,16 @@
+# Secrets & local runtime state — never commit these
+.env
+schedules.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+*.swp
+.idea/
+.vscode/
